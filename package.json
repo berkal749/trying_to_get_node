@@ -1,0 +1,17 @@
+{
+  "name": "lol",
+  "version": "1.0.0",
+  "description": "hallotourself",
+  "main": "another.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ach_dev2"
+  ],
+  "author": "amine",
+  "license": "ISC",
+  "dependencies": {
+    "loadash": "^1.0.0"
+  }
+}
